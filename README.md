@@ -85,10 +85,3 @@ Import repository ini sebagai proyek baru, pilih preset FastAPI, root directory 
 
 Mengimplementasikan opsi Sistem Fuzzy dalam Python. Bukan Machine Learning dengan data latih; batas 100 sampel dalam panduan berlaku khusus opsi ML. Sistem Fuzzy tidak ditandai poin lebih pada panduan. Program harus disertai laporan dan video presentasi, maksimal 15 slide/10 menit. Judul, identitas anggota, kontribusi individu, link laporan/video, serta persetujuan pengajuan judul harus dilengkapi kelompok berdasarkan keadaan sebenarnya.
 
-## Keterbatasan
-
-- Semua ukuran, jumlah kursi, status ketersediaan, dan target preferensi merupakan asumsi simulasi, bukan data nyata XXI, CGV, atau jaringan lain.
-- Skor bukan probabilitas, ukuran kesehatan, atau bukti kenyamanan pengguna nyata; validasi subjektif belum dilakukan.
-- Tidak ada transaksi tiket, integrasi akun, audio, atau model halangan kepala penonton.
-- Model perspektif menghasilkan ilustrasi 3D dari geometri; tidak menggantikan foto atau pengukuran auditorium.
-- Referensi dan kode dipakai secara etis; desain serta renderer proyek ini dibuat sendiri, tidak menyalin aplikasi komersial.
