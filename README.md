@@ -4,6 +4,14 @@
 
 Tugas Besar Kecerdasan Buatan · Teknik Komputer · Telkom University · Tahun Akademik 2026–2027
 
+## Anggota Kelompok
+
+| No | Nama | NIM |
+
+| 1 | Zaskia Angeline Valentya | 101032400148 |
+| 2 | Khaira Najwa Annisa | 101032400183 |
+| 3 | Nazela Afriliyanti | 101032400200 |
+
 DudukBioskop adalah prototipe akademik independen untuk memperkirakan sudut pandang dan merekomendasikan kursi bioskop secara personal. Tidak menjual tiket, tidak mengambil data jaringan bioskop, dan tidak terhubung dengan penyedia AI eksternal.
 
 **Live demo:** https://duduk-bioskop.vercel.app/
